@@ -1,1 +1,30 @@
-Welcome to the sdlc wiki!
+![sdlc: a request is sized S, M or L, then goes through Define, Build, Review and Ship to an open PR with CI green](https://github.com/tammai/sdlc/raw/main/docs/assets/banner.svg)
+
+A Claude Code harness for your SDLC: work sized to fit, Define → Build → Review → Ship, test-first proof, diff-based reviews, and a record of every change.
+
+You describe the work. sdlc decides how big it is, then takes it from intent to an open pull request. It asks you only at the decisions that matter. Everything it needs comes in one plugin.
+
+## What you get
+
+- **Work sized to fit.** A small fix runs straight through. A feature or a project gets a written plan first, and you approve it when the work is high-risk.
+- **Four phases.** Define → Build → Review → Ship, the same on every change.
+- **Test-first proof.** Each acceptance criterion has a test that fails before the code is written and passes after.
+- **Reviews picked from the diff.** Security, code, UI or none, depending on what the change touched.
+- **A record of every change.** Each change commits one file that says why it was made and how it was checked.
+- **Guardrails.** Hooks warn or block in real time on secrets, focused tests and force-pushes to main.
+- **Any stack, any repo shape.** Setup uses the commands your repo already runs, per package in a monorepo, and generates CI from them.
+
+## Where to go
+
+| You want to… | Read |
+|---|---|
+| Install it | [Install](Install), then [Quick start](Quick-start) |
+| Understand how it works | [How it works](How-it-works): tracks, phases, hard stops |
+| Know what to do in a situation | [Playbook](Playbook) |
+| Look something up | [Commands](Commands), [Configuration](Configuration), [Where things live](Where-things-live), [Glossary](Glossary) |
+| Fix something | [Health check](Health-check), [Troubleshooting](Troubleshooting) |
+| Know why it's built this way | [Design decisions (ADRs)](https://github.com/tammai/sdlc/blob/main/docs/adr/README.md) |
+
+![The four phases on each track](https://github.com/tammai/sdlc/raw/main/docs/diagrams/sdlc_full_flow.svg)
+
+Source, issues and releases: [github.com/tammai/sdlc](https://github.com/tammai/sdlc). Changes per version: [CHANGELOG](https://github.com/tammai/sdlc/blob/main/CHANGELOG.md).
