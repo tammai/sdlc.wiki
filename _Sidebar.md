@@ -31,4 +31,5 @@
 
 **Fix it**
 - [Health check](Health-check)
+- [Code health](Code-health)
 - [Troubleshooting](Troubleshooting)
